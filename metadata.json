@@ -1,0 +1,7 @@
+{
+  "name": "TeslaRent Philly - Model Y Luxury Rentals",
+  "description": "Premium 2025 Tesla Model Y rental service in Philadelphia. Features AI-powered driver license verification, dynamic pricing, and a sleek, high-performance booking interface.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
